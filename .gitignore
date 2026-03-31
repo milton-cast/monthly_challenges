@@ -1,0 +1,100 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ========================
+# Entornos virtuales
+# ========================
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ========================
+# Django
+# ========================
+*.log
+*.pot
+*.pyc
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# Archivos de configuración con secretos
+local_settings.py
+.env
+.env.*
+
+# Migraciones (opcional — descomenta si no quieres versionar migraciones)
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# ========================
+# Distribución / empaquetado
+# ========================
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+MANIFEST
+
+# ========================
+# Testing & cobertura
+# ========================
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ========================
+# VS Code
+# ========================
+.vscode/
+*.code-workspace
+
+# ========================
+# Sistema operativo
+# ========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ========================
+# Jupyter Notebooks
+# ========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ========================
+# Archivos estáticos recolectados
+# ========================
+staticfiles/
+static_root/
